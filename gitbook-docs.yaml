@@ -32,20 +32,6 @@ site:
           content:
             directory: ./documentation
     - type: section
-      key: section-3
-      title: TL;DR
-      path: tldr
-      description: ""
-      icon: snooze
-      children:
-        - type: space
-          key: space-3
-          title: TL;DR
-          path: api-reference
-          default: true
-          content:
-            directory: ./api-reference
-    - type: section
       key: section-4
       title: Changelog
       path: changelog
